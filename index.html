@@ -22,6 +22,7 @@ figure{margin:0;min-width:0}figure img{width:100%;aspect-ratio:2.35;object-posit
 details{margin-top:.8rem;border:1px solid currentColor;padding:.55rem .85rem}summary{font-weight:700;cursor:pointer;padding:.35rem 0}details h3{margin:1.15rem 0 .5rem;font-size:1.3rem}dl{margin:0 0 1rem}dl>div{display:flex;justify-content:space-between;gap:.7rem;border-bottom:1px solid color-mix(in srgb,currentColor 24%,transparent);padding:.28rem 0}dd{margin:0;text-align:right;font-weight:650}
 footer{background:var(--green);color:var(--cream);padding:1.8rem 0 2.4rem}footer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}footer p{margin:.5rem 0 .8rem}a.button{display:inline-block;background:var(--cream);color:var(--ink);padding:.65rem .8rem;font-weight:750;text-decoration:none;margin:.2rem .24rem .2rem 0}.partner .button{background:var(--gold)}a:focus-visible,summary:focus-visible{outline:3px solid #d66b44;outline-offset:4px}a:hover{text-decoration:underline}
 @media(max-width:680px){.wrap{width:calc(100% - 2rem)}header{padding-top:1.3rem}.hero{height:auto;grid-template-columns:2.75fr 1fr;grid-template-rows:auto auto;gap:.55rem}.hero .exterior{grid-row:auto;grid-column:span 2;height:auto;aspect-ratio:2.15}.hero .sign{grid-column:1;grid-row:2;height:auto;aspect-ratio:1.65}.hero .logo{grid-column:2;grid-row:2;height:0;min-height:100%}.menu-grid{grid-template-columns:1fr}.breakfast .gallery{grid-row:1}.gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem}.gallery figure img,.night .gallery img{aspect-ratio:1.23}.gallery figcaption{font-size:.86rem}.lunch{grid-template-columns:repeat(2,minmax(0,1fr))}.lunch figure img{aspect-ratio:1.55}footer .wrap{grid-template-columns:1fr}}
+.specials{background:#ffe0c6;border-block:1px solid #e8ae86}.specials-list{max-width:52rem;margin:1rem 0 0}.specials-list>div{padding:.7rem 0}.specials-list dt{font-weight:750}.specials-list dt span{display:block;font-size:.92rem;font-weight:400}.specials-list dd{flex-shrink:0}.specials-list small{font-size:.85rem}.specials-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.8rem;margin-top:1rem}.specials-photos img{aspect-ratio:4/3;border-radius:.4rem}
 </style>
 </head>
 <body>
@@ -39,6 +40,18 @@ footer{background:var(--green);color:var(--cream);padding:1.8rem 0 2.4rem}footer
 <p class="address"><strong>Wednesday–Sunday · 8 a.m.–7 p.m.</strong></p>
 </header>
 <main>
+<section class="section specials" aria-labelledby="specials"><div class="wrap">
+<h2 id="specials">Specials for the Week</h2>
+<dl class="specials-list">
+<div><dt>Veggie pizza roll <span>Spinach &amp; garlic</span></dt><dd>$7</dd></div>
+<div><dt>Meat pizza rolls <span>Pepperoni &amp; salami; mortadella, ricotta &amp; pistachio; or pepperoni &amp; sausage</span></dt><dd>$8</dd></div>
+<div><dt>Meat lasagna <span>Served with garlic bread</span></dt><dd>$10</dd></div>
+<div><dt>Cheeseburger <span>Cheddar, lettuce and mayo on a homemade bun</span></dt><dd>$10<br><small>With bacon $12</small></dd></div>
+<div><dt>French dip <span>Roast beef and mayo on a homemade bun, with au jus</span></dt><dd>$14</dd></div>
+<div><dt>Homemade soup with bread <span>Tomato or sweet potato, carrot &amp; squash bisque</span></dt><dd>$7</dd></div>
+</dl>
+<!-- weekly-specials-photos -->
+</div></section>
 <section class="section breakfast" aria-labelledby="breakfast"><div class="wrap">
 <p class="eyebrow">Breakfast menu</p>
 <h2 id="breakfast">Coffee, brunch &amp; the bakery</h2>
